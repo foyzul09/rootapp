@@ -18,7 +18,7 @@
           version = "latest";
           src = pkgs.fetchurl {
             url = "https://installer.rootapp.com/installer/Linux/X64/Root.AppImage";
-            sha256 = "sha256-EfMcDEuarJxY8qxYGt3vsBrSb9xT5RUGIrAkaliHTuI=";
+            sha256 = "sha256-9Y9b9Lp600HYVfenVtwzWiA3aqSamwrrLm/BZYDCc+4=";
           };
 
           extraInstallCommands = ''
